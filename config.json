@@ -1,0 +1,16 @@
+{
+  "model": "heygen/heygen-video-1",
+  "output_dir": "videos",
+  "default_duration": 5,
+  "default_first_frame": "assets/cover.jpg",
+  "max_concurrency": 1,
+  "scenes": [
+    {
+      "file": "scenes/00_intro.txt"
+    },
+    {
+      "file": "scenes/01_raccoon.txt",
+      "first_frame": "assets/forest.jpg"
+    }
+  ]
+}

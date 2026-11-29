@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.part
+.env
+*.env
+.DS_Store
